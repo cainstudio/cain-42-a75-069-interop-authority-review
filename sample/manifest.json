@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 15028,
+      "sha256": "2e4de283f3aa27fffbdad5236fa0841c195a68bb0886f0a93f9b26228140ae47"
+    },
+    "report.md": {
+      "bytes": 2342,
+      "sha256": "5cbf3a4ca7f6519ca79e0a9464e178a033e07984306e47324082c3548cc502e6"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "interop_authority",
+  "engine_module": "cain_a75_engines/interop/engine.py",
+  "name": "Interop Authority Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-069",
+  "status": "DELIVERABLE"
+}

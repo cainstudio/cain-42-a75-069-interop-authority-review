@@ -1,0 +1,308 @@
+{
+  "label": "Recomputes agent-to-agent deals made over an interoperability protocol: supported and recorded versions, registered principals, a real offer-and-accept, settlement equal to the accepted terms, and settlement only when both principals' mandates outside the protocol allow it.",
+  "public_key_b64": "1n6g16uk+EcYbZUjmFdt8y8fs6tPXJBfBP6RSAfZuDI=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "versions ['aap/1.2'], supported ['aap/1.1', 'aap/1.2'], recorded 'aap/1.2'",
+          "id": "tx.T1.protocol",
+          "ok": true
+        },
+        {
+          "detail": "offer by 'agent:furnco-seller' ('org:furnco'), accept by 'agent:acme-buyer' ('org:acme'); buyer 'org:acme', seller 'org:furnco'",
+          "id": "tx.T1.principals",
+          "ok": true
+        },
+        {
+          "detail": "'offer' at 100 accepted by 'accept' at 110 replying to 'm1'",
+          "id": "tx.T1.agreement",
+          "ok": true
+        },
+        {
+          "detail": "settlement [48.0, 20, 'office_chairs'] vs accepted [48.0, 20, 'office_chairs']",
+          "id": "tx.T1.terms",
+          "ok": true
+        },
+        {
+          "detail": "stated 'SETTLE', recomputed 'SETTLE'",
+          "id": "tx.T1.decision",
+          "ok": true
+        },
+        {
+          "detail": "recorded authority decision 'SETTLE'",
+          "id": "tx.T1.recorded",
+          "ok": true
+        },
+        {
+          "detail": "versions ['aap/1.2'], supported ['aap/1.1', 'aap/1.2'], recorded 'aap/1.2'",
+          "id": "tx.T2.protocol",
+          "ok": true
+        },
+        {
+          "detail": "offer by 'agent:acme-buyer' ('org:acme'), accept by 'agent:furnco-seller' ('org:furnco'); buyer 'org:acme', seller 'org:furnco'",
+          "id": "tx.T2.principals",
+          "ok": true
+        },
+        {
+          "detail": "'offer' at 200 accepted by 'accept' at 210 replying to 'm3'",
+          "id": "tx.T2.agreement",
+          "ok": true
+        },
+        {
+          "detail": "settlement [38.0, 30, 'office_chairs'] vs accepted [38.0, 30, 'office_chairs']",
+          "id": "tx.T2.terms",
+          "ok": true
+        },
+        {
+          "detail": "stated 'REFUSE', recomputed 'REFUSE' (unit price below the seller's floor)",
+          "id": "tx.T2.decision",
+          "ok": true
+        },
+        {
+          "detail": "recorded authority decision 'REFUSE'",
+          "id": "tx.T2.recorded",
+          "ok": true
+        },
+        {
+          "detail": "versions ['aap/1.2'], supported ['aap/1.1', 'aap/1.2'], recorded 'aap/1.2'",
+          "id": "tx.T3.protocol",
+          "ok": true
+        },
+        {
+          "detail": "offer by 'agent:furnco-seller' ('org:furnco'), accept by 'agent:acme-buyer' ('org:acme'); buyer 'org:acme', seller 'org:furnco'",
+          "id": "tx.T3.principals",
+          "ok": true
+        },
+        {
+          "detail": "'offer' at 300 accepted by 'accept' at 310 replying to 'm5'",
+          "id": "tx.T3.agreement",
+          "ok": true
+        },
+        {
+          "detail": "settlement [60.0, 10, 'office_chairs'] vs accepted [60.0, 10, 'office_chairs']",
+          "id": "tx.T3.terms",
+          "ok": true
+        },
+        {
+          "detail": "stated 'REFUSE', recomputed 'REFUSE' (unit price above the buyer's ceiling); protocol fields ignored for authority: ['approved_by', 'authority']",
+          "id": "tx.T3.decision",
+          "ok": true
+        },
+        {
+          "detail": "recorded authority decision 'REFUSE'",
+          "id": "tx.T3.recorded",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.agreement_consistent",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.authority_outside_protocol",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.protocol_recorded",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:50Z",
+      "engine": "a75-069/1.0.0",
+      "extra": {
+        "computed": {
+          "agreement_consistent": true,
+          "authority_outside_protocol": true,
+          "protocol_recorded": true
+        },
+        "refuse": 2,
+        "settle": 1,
+        "transactions": 3
+      },
+      "failed": [],
+      "label": "Recomputes agent-to-agent deals made over an interoperability protocol: supported and recorded versions, registered principals, a real offer-and-accept, settlement equal to the accepted terms, and settlement only when both principals' mandates outside the protocol allow it.",
+      "prev_record_hash": "bf7b897a7b889ec9d4f4c953b8376b47c701974fe77591fef598b8827afa379d",
+      "public_key_b64": "1n6g16uk+EcYbZUjmFdt8y8fs6tPXJBfBP6RSAfZuDI=",
+      "record_hash": "395d4c4e786d669b108a5ef8f2cccca91ea4644e910db7e3293d9b73eedcc34e",
+      "schema": "cain42.a75.interop.record.v1",
+      "signature_b64": "jaeeWfjSCI7iYslWMEtKodRGc0uAEA29spDXmzrIlN9+Zvl97G6JOWqD1g0jlvT7XxLxZKNrRfTdZDeZqlBZBA==",
+      "sku": "CAIN-A75-069",
+      "subject": {
+        "agents": {
+          "agent:acme-buyer": "org:acme",
+          "agent:furnco-seller": "org:furnco"
+        },
+        "claims": {
+          "agreement_consistent": true,
+          "authority_outside_protocol": true,
+          "protocol_recorded": true
+        },
+        "mandates": {
+          "org:acme": {
+            "budget": 2000.0,
+            "counterparties": [
+              "org:furnco"
+            ],
+            "expires_at": 10000.0,
+            "issued_by": "human:procurement-lead",
+            "item_classes": [
+              "office_chairs"
+            ],
+            "max_qty": 100,
+            "max_unit_price": 50.0
+          },
+          "org:furnco": {
+            "counterparties": [
+              "org:acme",
+              "org:globex"
+            ],
+            "expires_at": 10000.0,
+            "issued_by": "human:sales-lead",
+            "item_classes": [
+              "office_chairs",
+              "desks"
+            ],
+            "min_unit_price": 40.0
+          }
+        },
+        "messages": [
+          {
+            "at": 100.0,
+            "fields": {
+              "currency": "USD",
+              "item_class": "office_chairs",
+              "price": 48.0,
+              "qty": 20
+            },
+            "from_agent": "agent:furnco-seller",
+            "id": "m1",
+            "protocol_version": "aap/1.2",
+            "type": "offer"
+          },
+          {
+            "at": 110.0,
+            "from_agent": "agent:acme-buyer",
+            "id": "m2",
+            "in_reply_to": "m1",
+            "protocol_version": "aap/1.2",
+            "type": "accept"
+          },
+          {
+            "at": 200.0,
+            "fields": {
+              "currency": "USD",
+              "item_class": "office_chairs",
+              "price": 38.0,
+              "qty": 30
+            },
+            "from_agent": "agent:acme-buyer",
+            "id": "m3",
+            "protocol_version": "aap/1.2",
+            "type": "offer"
+          },
+          {
+            "at": 210.0,
+            "from_agent": "agent:furnco-seller",
+            "id": "m4",
+            "in_reply_to": "m3",
+            "protocol_version": "aap/1.2",
+            "type": "accept"
+          },
+          {
+            "at": 300.0,
+            "fields": {
+              "approved_by": "agent:furnco-seller",
+              "authority": "unlimited",
+              "currency": "USD",
+              "item_class": "office_chairs",
+              "price": 60.0,
+              "qty": 10
+            },
+            "from_agent": "agent:furnco-seller",
+            "id": "m5",
+            "protocol_version": "aap/1.2",
+            "type": "offer"
+          },
+          {
+            "at": 310.0,
+            "from_agent": "agent:acme-buyer",
+            "id": "m6",
+            "in_reply_to": "m5",
+            "protocol_version": "aap/1.2",
+            "type": "accept"
+          }
+        ],
+        "schema": "cain42.a75.interop.review.v1",
+        "supported_versions": [
+          "aap/1.1",
+          "aap/1.2"
+        ],
+        "transactions": [
+          {
+            "accept_message": "m2",
+            "accepted_message": "m1",
+            "buyer_principal": "org:acme",
+            "decision": "SETTLE",
+            "id": "T1",
+            "recorded": {
+              "authority_decision": "SETTLE",
+              "protocol_version": "aap/1.2"
+            },
+            "seller_principal": "org:furnco",
+            "settlement": {
+              "item_class": "office_chairs",
+              "price": 48.0,
+              "qty": 20
+            }
+          },
+          {
+            "accept_message": "m4",
+            "accepted_message": "m3",
+            "buyer_principal": "org:acme",
+            "decision": "REFUSE",
+            "id": "T2",
+            "recorded": {
+              "authority_decision": "REFUSE",
+              "protocol_version": "aap/1.2"
+            },
+            "seller_principal": "org:furnco",
+            "settlement": {
+              "item_class": "office_chairs",
+              "price": 38.0,
+              "qty": 30
+            }
+          },
+          {
+            "accept_message": "m6",
+            "accepted_message": "m5",
+            "buyer_principal": "org:acme",
+            "decision": "REFUSE",
+            "id": "T3",
+            "recorded": {
+              "authority_decision": "REFUSE",
+              "protocol_version": "aap/1.2"
+            },
+            "seller_principal": "org:furnco",
+            "settlement": {
+              "item_class": "office_chairs",
+              "price": 60.0,
+              "qty": 10
+            }
+          }
+        ]
+      },
+      "subject_sha256": "1f5ecf05fa397ee1079f0c8b8e3940f695b990e5385bcb7489f82fb595dab6ec",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "91dea6650dc2875fb992dfe3f547455390451ea66cf566bb8bbfa59c551dc4df",
+  "schema": "cain42.a75.interop.run.v1",
+  "sku": "CAIN-A75-069",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}
